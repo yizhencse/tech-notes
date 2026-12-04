@@ -1,0 +1,6 @@
+title: 技术笔记
+description: 服务器、网络与日常排障记录
+lang: zh-CN
+theme: minima
+markdown: kramdown
+baseurl: /tech-notes
