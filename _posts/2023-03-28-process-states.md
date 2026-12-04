@@ -1,0 +1,35 @@
+---
+layout: post
+title: "关于ps -aux进程状态stat的中Ss、S＜l、Ssl、SLl、SNl、R、R+的解释"
+date: 2023-03-28 16:27:00 +0800
+permalink: /notes/process-states/
+categories: ["Linux 与环境"]
+tags: ["Linux 与环境"]
+---
+
+*Notion 导出未包含本页创建日期，归档日期沿用所属笔记。*
+
+< 表示高优先级的进程(not nice to other users)
+
+N 低优先级(nice to other users)
+
++属于某个前台组的进程
+
+s 某一个回话的leader进程
+
+l 线程加锁
+
++后台运行进程组
+D 不可中断睡眠 (通常是在IO操作) 收到信号不唤醒和不可运行, 进程必须等待直到有中断发生
+
+R 正在运行或可运行（在运行队列排队中）
+
+S 可中断睡眠 (休眠中, 受阻, 在等待某个条件的形成或接受到信号)
+
+T 已停止的 进程收到SIGSTOP, SIGSTP, SIGTIN, SIGTOU信号后停止运行
+
+W 正在换页(2.6.内核之前有效)
+
+X 死进程 (未开启)
+
+Z 僵尸进程 进程已终止, 但进程描述符存在, 直到父进程调用wait4()系统调用后释放BSD风格的

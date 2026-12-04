@@ -2,6 +2,9 @@
 layout: post
 title: "移动家宽连 RackNerd IPv4 经常超时，我迁到洛杉矶后配了四条线路"
 date: 2026-12-04 11:00:00 +0800
+permalink: /2026/12/04/racknerd-ipv6.html
+categories: [网络与服务器]
+tags: [RackNerd, IPv6, Cloudflare, Clash]
 ---
 
 我一开始买的是 RackNerd 圣何塞机房，看中的是流量给得多。结果在我家中国移动宽带上，IPv4 的 SSH 经常超时，代理端口有时也连不上。同一台 VPS 从另一台海外服务器却能连通。这个对照帮我把问题缩小到家宽到 VPS 的连接。
