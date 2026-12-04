@@ -1,6 +1,7 @@
 ---
 layout: post
-title: "File"
+title: "Python 读写文本、JSON、CSV 和 Excel"
+description: "用具体代码示例比较几种常见文件格式的读写方式。"
 date: 2023-03-27 16:15:00 +0800
 permalink: /notes/python-file/
 categories: ["Python"]

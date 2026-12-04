@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{{ page.title | default: site.title | escape }}{% unless page.url == '/' %} · {{ site.title | escape }}{% endunless %}</title>
+  <meta name="description" content="{{ page.excerpt | default: site.description | strip_html | normalize_whitespace | truncate: 150 | escape }}">
+  <link rel="stylesheet" href="{{ '/assets/notes.css' | relative_url }}">
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<div class="shell">
+  <aside class="sidebar">
+    <a class="brand" href="{{ '/' | relative_url }}"><span class="mark" aria-hidden="true">⌘</span>{{ site.title | escape }}</a>
+    <nav aria-label="主导航">
+      <a href="{{ '/' | relative_url }}">全部文章</a>
+      <a href="{{ '/' | relative_url }}#categories">分类</a>
+      <a href="{{ '/' | relative_url }}#archives">归档</a>
+    </nav>
+    <a class="repository" href="https://github.com/yizhencse/tech-notes">GitHub ↗</a>
+  </aside>
+  <main id="main">
+    {{ content }}
+  </main>
+</div>
+</body>
+</html>

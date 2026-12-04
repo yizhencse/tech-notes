@@ -1,6 +1,7 @@
 ---
 layout: post
-title: "多级文件遍历"
+title: "Python 如何遍历多级目录"
+description: "用 os.walk 遍历目录树，并按文件名或扩展名筛选。"
 date: 2023-03-27 16:15:00 +0800
 permalink: /notes/walk-directories/
 categories: ["Python"]

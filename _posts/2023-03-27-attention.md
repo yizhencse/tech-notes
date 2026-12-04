@@ -1,6 +1,7 @@
 ---
 layout: post
-title: "Attention"
+title: "Python 的 == 和 is 有什么区别"
+description: "用列表和 None 示例区分值相等和对象身份。"
 date: 2023-03-27 16:15:00 +0800
 permalink: /notes/attention/
 categories: ["Python"]
@@ -9,19 +10,18 @@ tags: ["Python"]
 
 *Notion 导出未包含本页创建日期，归档日期沿用所属笔记。*
 
-## Python判断对象是否相等（== 和 is）
+在 Python 里，`==` 比较值是否相等，`is` 比较两个变量是否引用同一个对象。
 
-Python中的对象包含三个基本要素，分别是：
+```python
+a = [1, 2]
+b = [1, 2]
+c = a
 
-> id：用来唯一标识一个对象，可以理解为内存地址；
-type：标识对象的类型；
-value：对象的值；
->
-
-== ：比较两个对象的内容是否相等，即两个对象的 value 是否相等，无论 id 是否相等，默认会调用对象的 **eq**()方法
-
-is： 比较的是两个对象是不是完全相同，即他们的 id 要相等。
-
+assert a == b
+assert a is not b
+assert a is c
 ```
-     也就是说如果  a is b  为 True，那么 a == b 也为True
-```
+
+这里 `a` 和 `b` 是两个内容相同的列表。修改 `c` 会改变 `a`，因为它们引用同一个列表。
+
+比较普通数值、字符串或容器里的值时用 `==`。检查对象是否为 `None` 时，用 `value is None`。

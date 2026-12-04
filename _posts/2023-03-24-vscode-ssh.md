@@ -1,6 +1,7 @@
 ---
 layout: post
-title: "Vscode 免密"
+title: "VS Code Remote SSH 如何配置公钥登录"
+description: "把本机公钥加入服务器，并通过 SSH 配置简化 VS Code 远程连接。"
 date: 2023-03-24 18:13:00 +0800
 permalink: /notes/vscode-ssh/
 categories: ["开发工具"]

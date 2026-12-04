@@ -1,6 +1,7 @@
 ---
 layout: post
-title: "关于ps -aux进程状态stat的中Ss、S＜l、Ssl、SLl、SNl、R、R+的解释"
+title: "如何读懂 ps aux 的 STAT 列"
+description: "区分进程主状态与附加标记，理解 Ss、Sl、R 等常见组合。"
 date: 2023-03-28 16:27:00 +0800
 permalink: /notes/process-states/
 categories: ["Linux 与环境"]

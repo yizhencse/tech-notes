@@ -1,0 +1,12 @@
+---
+layout: site
+---
+<article class="reading">
+  <header>
+    <a class="back" href="{{ '/' | relative_url }}">← 全部文章</a>
+    <div class="meta">{{ page.categories | join: ' · ' | escape }} <span aria-hidden="true">/</span> <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%Y-%m-%d' }}</time></div>
+    <h1>{{ page.title | escape }}</h1>
+    {% if page.tags.size > 0 %}<ul class="tags" aria-label="标签">{% for tag in page.tags %}<li>{{ tag | escape }}</li>{% endfor %}</ul>{% endif %}
+  </header>
+  <div class="prose">{{ content }}</div>
+</article>

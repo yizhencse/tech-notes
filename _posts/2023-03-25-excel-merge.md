@@ -1,21 +1,22 @@
 ---
 layout: post
-title: "EXCEL 按列值合并"
+title: "Excel 用 VLOOKUP 按键合并两个表"
+description: "按 ID 从另一张工作表补齐列，解释精确匹配和固定查找范围。"
 date: 2023-03-25 23:51:00 +0800
 permalink: /notes/excel-merge/
 categories: ["办公效率"]
 tags: ["Office"]
 ---
 
-[EXCEL中如何实现两个表格之间的数据自动匹配、补全合并成一个表格？ - 知乎](https://www.zhihu.com/question/37094976)
+假设当前表的 `B2` 是要查的 ID，`Sheet2` 的 B 列放 ID，C 列放要补齐的数据。可将下面的公式填到当前表的结果列，再向下填充：
 
-套用格式后，函数如下：
+```text
+=VLOOKUP(B2,Sheet2!$B$2:$C$6,2,FALSE)
+```
 
-=VLOOKUP(B2,SHEET2!$B$2:$C$6,2,FALSE)
+- `B2` 是当前行的查找值，向下填充会变成 `B3`、`B4`。
+- `Sheet2!$B$2:$C$6` 是固定的查找范围。VLOOKUP 在范围的第一列找 ID。
+- `2` 返回这个范围的第二列，也就是 Sheet2 的 C 列。
+- `FALSE` 要求精确匹配。出现 `#N/A` 时，先检查 ID 是否存在，以及两张表的 ID 类型是否一致。
 
-1. “=VLOOKUP”是函数名；
-2. “B2”代表当前表格中的[B列](https://www.zhihu.com/search?q=B%E5%88%97&search_source=Entity&hybrid_search_source=Entity&hybrid_search_extra=%7B%22sourceType%22%3A%22answer%22%2C%22sourceId%22%3A70734204%7D)第2行的数据，也就是要在Sheet2中查找与B2相同的数据；
-3. “Sheet2!”是代表表格），“!”不能丢，有了叹号电脑才知道你指的是表格2，否则应该会报错；
-4. “$B$2:$C$6”代表在Sheet2表格内B2到C6的2*5这样的一个查找范围；
-5. “2”代表B2到C6这个范围里的第几列，也就是第二列，如果填“1”那就是第一列，以此类推；
-6. “FALSE”不知道为什么，本着只知其然不知其所以然的态度，照着填上就可以了。
+[原讨论](https://www.zhihu.com/question/37094976)

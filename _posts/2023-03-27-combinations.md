@@ -1,6 +1,7 @@
 ---
 layout: post
-title: "排列组合"
+title: "Python itertools 的排列与组合"
+description: "用 itertools 生成排列和组合，了解是否考虑顺序。"
 date: 2023-03-27 16:15:00 +0800
 permalink: /notes/combinations/
 categories: ["Python"]

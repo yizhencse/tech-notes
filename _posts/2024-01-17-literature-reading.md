@@ -1,6 +1,7 @@
 ---
 layout: post
-title: "文献"
+title: "按阅读目标整理文献笔记"
+description: "按研究背景、设计思路和写作任务选择精读部分，并记录图表和句式。"
 date: 2024-01-17 17:39:00 +0800
 permalink: /notes/literature-reading/
 categories: ["研究与工具"]

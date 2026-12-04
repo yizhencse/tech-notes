@@ -1,6 +1,7 @@
 ---
 layout: post
-title: "Github Tips"
+title: "Git 与 GitHub 常用操作"
+description: "从提交、远程仓库到分支合并，整理日常开发常用的 Git 命令。"
 date: 2023-03-23 15:05:00 +0800
 permalink: /notes/github-tips/
 categories: ["开发工具"]
